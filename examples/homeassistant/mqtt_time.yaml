@@ -11,6 +11,6 @@ automation:
     actions:
       - action: mqtt.publish
         data: 
-          topic: "cmnd/mqttime"   //This is the MQTT time topic as specified in the web app
+          topic: "cmnd/mqttime"   #This is the MQTT time topic as specified in the web app
           payload: {{ (states('sensor.date')) ~ ' ' + (states('sensor.time')) ~ ':00' }}  //yyyy-mm-dd hh:mm:00
-          retain: true            //IMPORTANT!
+          retain: true            #IMPORTANT!
