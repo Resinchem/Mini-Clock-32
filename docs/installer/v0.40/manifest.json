@@ -1,0 +1,12 @@
+{
+  "name": "MiniClock 32",
+  "version": "0.40",
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        { "path": "MiniClock_v0.40_Full.bin", "offset": 0 }
+      ]
+    }
+  ]
+}

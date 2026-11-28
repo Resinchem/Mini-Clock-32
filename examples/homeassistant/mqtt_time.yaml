@@ -1,0 +1,16 @@
+# =======================================================================
+#  Example automation to publish date/time to MQTT each minute
+#    - Updates and publishes the current time at the top of every minute
+#    - Topic needs to be RETAINED for proper operation
+# =======================================================================
+automation:
+  - alias: Publish Date Time
+    triggers:
+      - trigger: state
+        entity_id: sensor.time
+    actions:
+      - action: mqtt.publish
+        data: 
+          topic: "cmnd/mqttime"   //This is the MQTT time topic as specified in the web app
+          payload: {{ (states('sensor.date')) ~ ' ' + (states('sensor.time')) ~ ':00' }}  //yyyy-mm-dd hh:mm:00
+          retain: true            //IMPORTANT!

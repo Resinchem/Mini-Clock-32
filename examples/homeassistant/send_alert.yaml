@@ -1,0 +1,33 @@
+# =======================================================================
+#  Example automation to publish an alert to the system when a door opens
+#    - First automation sends the alert when door opens
+#    - Second automation automatically clears the alert when door closes
+#
+#  Assumes defined command topic is 'miniclock'
+# =======================================================================
+automation:
+  ## Send Alert when Garage Door Opens and sound buzzer for 1 second every 30 seconds
+  - alias: Garage Door Alert Msg
+    triggers:
+      - trigger: state
+        entity_id: binary_sensor.garage_door_pos
+        to: 'ON'
+    actions:
+      - action: mqtt.publish
+        data:
+          topic: 'cmnd/miniclock/alert'
+          payload: 'door, open, 00ff00, ff0000, 1, 30'
+          
+  ## Clear alert when Garage Door Closes
+  - alias: Garage Door Clear Alert
+    triggers:
+      - trigger: state
+        entity_id: binary_sensor.garage_door_pos
+        from: 'ON'
+        to: 'OFF'
+    actions:
+      - action: mqtt.publish
+        data:
+          topic: 'cmnd/miniclock/rem_dismiss'
+          payload: '1'
+  
