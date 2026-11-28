@@ -24,14 +24,14 @@ To stay informed, it is recommended to "Watch" the official repository:
 2. Navigate to the [Mini-Clock-32](https://github.com/Resinchem/Mini-Clock-32) repository.
 3. Set a **Watch** notification for "Releases."
 
-&emsp;&emsp;<img src="images/update_me.jpg" alt="Update Me" width="400px">
+&emsp;&emsp;<img src="images/firmwareupdate_githubwatch.jpg" alt="Github Watch" width="500px">
 
 Assure you have enabled notifcations in your Github settings and you can receive an email or a push notification in Github whenever a new release is published.
 
 ## Obtaining the Latest Firmware
 The most recent stable files are always located in the **Releases** section of the GitHub repository.
 
-<img src="images/update_me.jpg" alt="Update Me" width="300px">
+<img src="images/firmwareupdate_githubrelease.jpg" alt="Github Releases" width="550px">
 
 
 ### Release Notes
@@ -41,7 +41,7 @@ Each release includes notes detailing exactly what changed. Read these notes car
 {: .important }
 
 _Example of a Breaking Changes section in release notes:_<br>
-<img src="images/update_me.jpg" alt="Update Me" width="300px">
+<img src="images/firmwareupdate_githubbreaking.jpg" alt="Breaking Change" width="550px">
 
 ### Which file do I need?
 If you are running the standard, unmodified firmware, you only need the `_Update.bin` files under the release's assets:
