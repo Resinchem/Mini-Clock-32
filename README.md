@@ -2,7 +2,7 @@
 An easy-to-build mini-clock, timer, scoreboard and reminder system based on the ESP32. 
 <p align="center">
 <img src="docs/images/clock_anim.gif" width="200px"><br>
-<img src="docs/images/modes.jpg" width="300px">
+<img src="docs/images/Modes.jpg" width="300px">
 </p>
 
 ## Some Key Features Include
