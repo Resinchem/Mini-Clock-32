@@ -315,7 +315,7 @@ const char *mainpage = R"literal(
         <tr>
           <td>Units:</td>
           <td><input type="radio" id="tempf" name="tempsymbol" value="13">Fahrenheit&ensp;
-              <input type="radio" id="tempc" name="tempsymbol" value="12">Celcius</td>
+              <input type="radio" id="tempc" name="tempsymbol" value="12">Celsius</td>
           <td><span id="tempsymmsg" name="tempsymmsg" style="color: red;">&nbsp;</span></td>
         </tr><tr>
           <td>Display:</td>
@@ -1500,7 +1500,7 @@ const char *timetemppage = R"literal(
         <tr>
           <td>Units:</td>
           <td><input type="radio" id="tempf" name="tempsymbol" value="13">Fahrenheit&ensp;
-              <input type="radio" id="tempc" name="tempsymbol" value="12">Celcius</td>
+              <input type="radio" id="tempc" name="tempsymbol" value="12">Celsius</td>
           <td><span id="tempsymmsg" name="tempsymmsg" style="color: red;">&nbsp;</span></td>
         </tr><tr>
           <td>Display:</td>
