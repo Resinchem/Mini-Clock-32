@@ -12,7 +12,7 @@ has_toc: false
 ---
 
 <p align="center">
-  <img src="images/modes.jpg" width="350px" alt="Car in garage">
+  <img src="images/Modes.jpg" width="350px" alt="Car in garage">
 </p>
 
 ## What is this?
