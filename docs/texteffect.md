@@ -65,7 +65,7 @@ Controls how fast an effect is applied.  For example, when using the Flashing ef
       <td>N/A</td>
       <td>How rapidly the text flashes.</td>
       <td><img src="images/flash_one.jpg" 
-        data-swap="images/flash_one.gif" 
+        data-swap="images/flash_one.GIF" 
         data-state="static" 
         onclick="let temp = this.src; this.src = this.getAttribute('data-swap'); this.setAttribute('data-swap', temp);" 
         width="100" style="cursor: pointer;"></td>
@@ -75,7 +75,7 @@ Controls how fast an effect is applied.  For example, when using the Flashing ef
       <td>How long each line is displayed</td>
       <td>How rapidly the text flashes.  Each row flashes as many times as possible during its "row interval" period.</td>
       <td><img src="images/flash_two.jpg" 
-        data-swap="images/flash_two.gif" 
+        data-swap="images/flash_two.GIF" 
         data-state="static" 
         onclick="let temp = this.src; this.src = this.getAttribute('data-swap'); this.setAttribute('data-swap', temp);" 
         width="100" style="cursor: pointer;"></td>
@@ -86,7 +86,7 @@ Controls how fast an effect is applied.  For example, when using the Flashing ef
       <td>N/A</td>
       <td>How rapidly the text flashes. Flashes three times, then pauses briefly before repeating.</td>
       <td><img src="images/flashalt_one.jpg" 
-        data-swap="images/flashalt_one.gif" 
+        data-swap="images/flashalt_one.GIF" 
         data-state="static" 
         onclick="let temp = this.src; this.src = this.getAttribute('data-swap'); this.setAttribute('data-swap', temp);" 
         width="100" style="cursor: pointer;"></td>
@@ -96,7 +96,7 @@ Controls how fast an effect is applied.  For example, when using the Flashing ef
       <td>N/A</td>
       <td>How rapidly the text flashes.  Each row flashes three times before switching lines. Row interval is ignored, as each row is displayed until three flashes complete, based on the speed alone.</td>
       <td><img src="images/flashalt_two.jpg" 
-        data-swap="images/flashalt_two.gif" 
+        data-swap="images/flashalt_two.GIF" 
         data-state="static" 
         onclick="let temp = this.src; this.src = this.getAttribute('data-swap'); this.setAttribute('data-swap', temp);" 
         width="100" style="cursor: pointer;"></td>
@@ -107,7 +107,7 @@ Controls how fast an effect is applied.  For example, when using the Flashing ef
       <td>N/A</td>
       <td>How rapidly each character appears.</td>
       <td><img src="images/appear_one.jpg" 
-        data-swap="images/appear_one.gif" 
+        data-swap="images/appear_one.GIF" 
         data-state="static" 
         onclick="let temp = this.src; this.src = this.getAttribute('data-swap'); this.setAttribute('data-swap', temp);" 
         width="100" style="cursor: pointer;"></td>
@@ -117,7 +117,7 @@ Controls how fast an effect is applied.  For example, when using the Flashing ef
       <td>N/A</td>
       <td>How rapidly each character appears.  Each line remains on the display until all characters are displayed (including blanks).  Then switches to the second line and repeats.</td>
       <td><img src="images/appear_two.jpg" 
-        data-swap="images/appear_two.gif" 
+        data-swap="images/appear_two.GIF" 
         data-state="static" 
         onclick="let temp = this.src; this.src = this.getAttribute('data-swap'); this.setAttribute('data-swap', temp);" 
         width="100" style="cursor: pointer;"></td>
@@ -128,7 +128,7 @@ Controls how fast an effect is applied.  For example, when using the Flashing ef
       <td>N/A</td>
       <td>How rapidly each character appears and then flashes three times.</td>
       <td><img src="images/appearflash_one.jpg" 
-        data-swap="images/appearflash_one.gif" 
+        data-swap="images/appearflash_one.GIF" 
         data-state="static" 
         onclick="let temp = this.src; this.src = this.getAttribute('data-swap'); this.setAttribute('data-swap', temp);" 
         width="100" style="cursor: pointer;"></td>
@@ -138,7 +138,7 @@ Controls how fast an effect is applied.  For example, when using the Flashing ef
       <td>N/A</td>
       <td>How rapidly each character appears.  Each line remains on the display until all characters are displayed (including blanks) and then flashes three times.  Then switches to the second line and repeats.</td>
       <td><img src="images/appearflash_two.jpg" 
-        data-swap="images/appearflash_two.gif" 
+        data-swap="images/appearflash_two.GIF" 
         data-state="static" 
         onclick="let temp = this.src; this.src = this.getAttribute('data-swap'); this.setAttribute('data-swap', temp);" 
         width="100" style="cursor: pointer;"></td>
@@ -149,7 +149,7 @@ Controls how fast an effect is applied.  For example, when using the Flashing ef
       <td>N/A</td>
       <td>How rapidly the text fades in from blank to the current LED brightness level in five equal steps. <i>See special note below.</i></td>
       <td><img src="images/fadein_one.jpg" 
-        data-swap="images/fadein_one.gif" 
+        data-swap="images/fadein_one.GIF" 
         data-state="static" 
         onclick="let temp = this.src; this.src = this.getAttribute('data-swap'); this.setAttribute('data-swap', temp);" 
         width="100" style="cursor: pointer;"></td>
@@ -159,7 +159,7 @@ Controls how fast an effect is applied.  For example, when using the Flashing ef
       <td>N/A</td>
       <td>How rapidly the text fades-in.  Each row remains on the display until its fade-in is complete before switching to the other row. Row interval is ignored.</td>
       <td><img src="images/fadein_two.jpg" 
-        data-swap="images/fadein_two.gif" 
+        data-swap="images/fadein_two.GIF" 
         data-state="static" 
         onclick="let temp = this.src; this.src = this.getAttribute('data-swap'); this.setAttribute('data-swap', temp);" 
         width="100" style="cursor: pointer;"></td>
@@ -170,7 +170,7 @@ Controls how fast an effect is applied.  For example, when using the Flashing ef
       <td>N/A</td>
       <td>How rapidly the text fades out from the current LED brightness level to blank in five equal steps. <i>See special note below.</i></td>
       <td><img src="images/fadeout_one.jpg" 
-        data-swap="images/fadeout_one.gif" 
+        data-swap="images/fadeout_one.GIF" 
         data-state="static" 
         onclick="let temp = this.src; this.src = this.getAttribute('data-swap'); this.setAttribute('data-swap', temp);" 
         width="100" style="cursor: pointer;"></td>
@@ -180,7 +180,7 @@ Controls how fast an effect is applied.  For example, when using the Flashing ef
       <td>N/A</td>
       <td>How rapidly the text fades-out.  Each row remains on the display until its fade-out is complete before switching to the other row. Row interval is ignored.</td>
       <td><img src="images/fadeout_two.jpg" 
-        data-swap="images/fadeout_two.gif" 
+        data-swap="images/fadeout_two.GIF" 
         data-state="static" 
         onclick="let temp = this.src; this.src = this.getAttribute('data-swap'); this.setAttribute('data-swap', temp);" 
         width="100" style="cursor: pointer;"></td>
@@ -191,7 +191,7 @@ Controls how fast an effect is applied.  For example, when using the Flashing ef
       <td>N/A</td>
       <td>How rapidly the text colors update</td>
       <td><img src="images/rainbow_one.jpg" 
-        data-swap="images/rainbow_one.gif" 
+        data-swap="images/rainbow_one.GIF" 
         data-state="static" 
         onclick="let temp = this.src; this.src = this.getAttribute('data-swap'); this.setAttribute('data-swap', temp);" 
         width="100" style="cursor: pointer;"></td>
@@ -201,7 +201,7 @@ Controls how fast an effect is applied.  For example, when using the Flashing ef
       <td>How long each line is displayed</td>
       <td>How rapidly the text colors update.  Colors will update as many times as possible during its "row interval" period.</td>
       <td><img src="images/rainbow_two.jpg" 
-        data-swap="images/rainbow_two.gif" 
+        data-swap="images/rainbow_two.GIF" 
         data-state="static" 
         onclick="let temp = this.src; this.src = this.getAttribute('data-swap'); this.setAttribute('data-swap', temp);" 
         width="100" style="cursor: pointer;"></td>
