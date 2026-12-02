@@ -30,7 +30,7 @@ An easy-to-build mini-clock, timer, scoreboard and reminder system based on the 
 ## Build and Use Instructions
 Resource | Details
 -----|------
-[Video Overview of the Project]() | **UPDATE ME!** YouTube overview of the project and build.
+[Video Overview of the Project](https://youtu.be/R3FNJjuwIRQ) | YouTube overview of the project and build.
 [Hardware Build Guide](https://resinchemtech.blogspot.com/2026/10/mini-matrix32.html) | Includes parts lists, wiring diagrams, assembly instructions and more.
 [Firmware Installation and User Guide](https://resinchem.github.io/Mini-Clock-32/) | Covers installing the firmware, onboarding and general use of the system
 
