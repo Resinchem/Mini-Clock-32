@@ -13,14 +13,6 @@ has_toc: false
   <img src="images/clock_anim.gif" width="350">
 </p> 
 
-
-<span style="font-size: 15px">**THIS PROJECT IS NOT YET PUBLICLY AVAILABLE.  Planned Release date is December 5, 2026**</span>
-{: .label .label-yellow }
-
->**This means the project repository and some links, like to the video overview and Hardware Build Guides, will not be available until that time.  In addition, the embedded firmware installer on the installation page may not install the latest version prior to the public release. This message will be removed when the entire project is live and available.**
-{: .warning}
-<HR>
-
 This site contains information regarding the installation, configuration and use of the firmware for this project. This includes the installation, onboarding, configuration and general use of the embedded web application.<br>
 
 > **⚠️ Build Instruction Notice**<br> This documentation **does not** contain build instructions, parts lists, or wiring diagrams. For the physical build details, please refer to the following resources:
